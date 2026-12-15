@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8b0000&height=220&section=header&text=Ahmed%20Abdrebbi&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Web%20Developer&descSize=18&descAlignY=60" width="100%" alt="Ahmed Abdrebbi, Web Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8b0000&height=220&section=header&text=Ahmed%20Abdrebbi&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Web%20Developer&descSize=18&descAlignY=60" width="100%" alt="Ahmed Abdrebbi, mobile dev ai argument"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E50914&center=true&vCenter=true&width=600&lines=%3E+Dexter+mode%3A+ON;%3E+I+dissect+bugs+line+by+line;%3E+Building+things+for+the+web;%3E+Open+to+internships+and+freelance" alt="Typing animation"/>
 
@@ -17,8 +17,8 @@
 ```yaml
 name: Ahmed Abdrebbi
 alias: Dexter Morgan
-focus: Web development
-looking_for: [Internship, Job, Freelance]
+focus: Full Stack Mobile dev ai argument
+looking_for: improving
 status: Focusing 🎯
 ```
 
@@ -26,6 +26,7 @@ status: Focusing 🎯
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code"/>
+
 </div>
 
 ## 🗂️ Selected cases
