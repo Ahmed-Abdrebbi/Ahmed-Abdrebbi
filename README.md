@@ -1,58 +1,89 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Ahmed Abdrebbi - Forensic Case File Header"/>
+<img src="assets/header.svg" width="100%" alt="Case file: Ahmed Abdrebbi, mobile and AI developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E50914&center=true&vCenter=true&width=600&lines=%3E+Dexter+mode%3A+ON;%3E+I+dissect+bugs+line+by+line;%3E+Building+things+for+the+web;%3E+Open+to+internships+and+freelance" alt="Typing animation"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-c1121f?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdrebbi-227461403/)
+[![Instagram](https://img.shields.io/badge/Instagram-c1121f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/a_7med84/)
+[![Reddit](https://img.shields.io/badge/Reddit-c1121f?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/HumanYesterday2713/)
 
-<br/>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdrebbi-227461403/)
-[![Instagram](https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/a_7med84/)
-[![Reddit](https://img.shields.io/badge/Reddit-8B0000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/HumanYesterday2713/)
+## Suspect profile
 
+```yaml
+name: Ahmed Abdrebbi
+base: Morocco
+focus: [full-stack mobile, AI agents, digital marketing]
+method: read every line, then write it
+status: focusing
+```
+
+## Lab equipment
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,postgres,prisma,docker,git,github,vscode,html,css&theme=dark&perline=7" alt="Tools"/>
 </div>
 
 <img src="assets/tape.svg" width="100%" alt=""/>
 
-## 🩸 About me
+## Open cases
 
-```yaml
-name: Ahmed Abdrebbi
-alias: Dexter Morgan
-focus: Full_Stack_Mobile_dev_ai_argument---- Digital_Marketing
-looking_for: improving__________SuucSS 
-status: Focusing 🎯
-```
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🔪 My toolkit
+**Exhibit A** &nbsp; `ON FILE`
+
+### [InHome.ma](https://github.com/Ahmed-Abdrebbi/InHome----APP)
+
+A mobile marketplace.
+
+</td>
+<td width="50%" valign="top">
+
+**Exhibit B** &nbsp; `UNDER ANALYSIS`
+
+### [Smart Shop Assistant](https://github.com/Ahmed-Abdrebbi/smart-shop-assistant)
+
+Mobile boutique with an AI assistant that searches products.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Exhibit C** &nbsp; `UNDER ANALYSIS`
+
+### [RestoHub](https://github.com/Ahmed-Abdrebbi/RestoHub)
+
+Restaurant ordering app with an AI digital waiter.
+
+</td>
+<td width="50%" valign="top">
+
+**Exhibit D** &nbsp; `NEW CASE`
+
+### [When Did I Last…?](https://github.com/Ahmed-Abdrebbi/when-did-i-last)
+
+Tracks the last time a task was done. Just getting started.
+
+</td>
+</tr>
+</table>
+
+<img src="assets/tape.svg" width="100%" alt=""/>
+
+## Forensic report
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code"/>
-
-</div>
-
-## 🗂️ Selected cases
-
-| Project | What it is |
-|---|---|
-| [InHome.ma](https://github.com/Ahmed-Abdrebbi/InHome----APP) | A mobile marketplace |
-| [Smart Shop Assistant](https://github.com/Ahmed-Abdrebbi/smart-shop-assistant) | Boutique mobile avec un assistant IA qui cherche des produits |
-| [When Did I Last…?](https://github.com/Ahmed-Abdrebbi/when-did-i-last/tree/main) | Application mobile pour suivre la dernière fois qu'une tâche a été faite. |
-| [RestoHub](https://github.com/Ahmed-Abdrebbi/RestoHub) | Application de commande pour restaurant avec un serveur digital IA |
-
-## 📊 Evidence
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Abdrebbi&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=e50914&icon_color=e50914&text_color=ffffff" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Abdrebbi&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=e50914&text_color=ffffff" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Abdrebbi&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=c1121f&icon_color=c1121f&text_color=f2efe9" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Abdrebbi&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=c1121f&icon_color=c1121f&text_color=f2efe9" alt="Top languages"/>
 <br/>
-<img src="https://streak-stats.demolab.com?user=Ahmed-Abdrebbi&hide_border=true&background=0D0D0D&ring=E50914&fire=E50914&currStreakLabel=E50914&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=FFFFFF&dates=999999" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=Ahmed-Abdrebbi&hide_border=true&background=0A0A0C&ring=C1121F&fire=C1121F&currStreakLabel=C1121F&sideNums=F2EFE9&currStreakNum=F2EFE9&sideLabels=F2EFE9&dates=8D8A85" alt="GitHub streak"/>
 </div>
 
-## 🐍 Hunting contributions
+## Following the trail
 
-<div align="center">
 <img src="https://raw.githubusercontent.com/Ahmed-Abdrebbi/Ahmed-Abdrebbi/output/snake.svg" width="100%" alt="Contribution snake"/>
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8b0000&height=110&section=footer" width="100%" alt=""/>
+<img src="assets/tape.svg" width="100%" alt=""/>
