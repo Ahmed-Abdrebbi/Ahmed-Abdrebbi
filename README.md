@@ -35,7 +35,7 @@ status: Focusing 🎯
 |---|---|
 | [InHome.ma](https://github.com/Ahmed-Abdrebbi/InHome----APP) | A mobile marketplace |
 | [Smart Shop Assistant](https://github.com/Ahmed-Abdrebbi/smart-shop-assistant) | Boutique mobile avec un assistant IA qui cherche des produits |
-| [✂️ Rock Paper Scissors](https://github.com/Ahmed-Abdrebbi/-Rock-Paper-Scissors-game) | The classic game in the browser |
+| [When Did I Last…?](https://github.com/Ahmed-Abdrebbi/when-did-i-last/tree/main) | Application mobile pour suivre la dernière fois qu'une tâche a été faite. |
 | [RestoHub](https://github.com/Ahmed-Abdrebbi/RestoHub) | Application de commande pour restaurant avec un serveur digital IA |
 
 ## 📊 Evidence
