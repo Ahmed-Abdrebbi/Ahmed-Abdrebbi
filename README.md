@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8b0000&height=220&section=header&text=Ahmed%20Abdrebbi&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Web%20Developer&descSize=18&descAlignY=60" width="100%" alt="Ahmed Abdrebbi, mobile dev ai argument"/>
+<img src="assets/header.svg" width="100%" alt="Ahmed Abdrebbi - Forensic Case File Header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=E50914&center=true&vCenter=true&width=600&lines=%3E+Dexter+mode%3A+ON;%3E+I+dissect+bugs+line+by+line;%3E+Building+things+for+the+web;%3E+Open+to+internships+and+freelance" alt="Typing animation"/>
 
@@ -11,6 +11,8 @@
 [![Reddit](https://img.shields.io/badge/Reddit-8B0000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/HumanYesterday2713/)
 
 </div>
+
+<img src="assets/tape.svg" width="100%" alt=""/>
 
 ## 🩸 About me
 
