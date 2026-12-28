@@ -6,9 +6,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdrebbi-227461403)
-[![Instagram](https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/a_7med84/)
-[![Reddit](https://img.shields.io/badge/Reddit-8B0000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/HumanYesterday2713/)
+[![LinkedIn](https://www.linkedin.com/in/ahmed-abdrebbi-227461403/)
+[![Instagram](https://www.instagram.com/a_7med84/)
+[![Reddit](https://www.reddit.com/user/HumanYesterday2713/)
 
 </div>
 
@@ -17,8 +17,8 @@
 ```yaml
 name: Ahmed Abdrebbi
 alias: Dexter Morgan
-focus: Full Stack Mobile dev ai argument
-looking_for: improving
+focus: Full_Stack_Mobile_dev_ai_argument---- Digital_Marketing
+looking_for: improving__________SuucSS 
 status: Focusing 🎯
 ```
 
@@ -33,10 +33,10 @@ status: Focusing 🎯
 
 | Project | What it is |
 |---|---|
-| [🎬 CinePlainAir](https://github.com/Ahmed-Abdrebbi/CinePlainAirPROj) | A full cinema festival website |
-| [🎯 Number Guessing Game](https://github.com/Ahmed-Abdrebbi/number-guessing-game) | Guess the number with "too high / too low" hints |
+| [InHome.ma](https://github.com/Ahmed-Abdrebbi/InHome----APP) | A mobile marketplace |
+| [Smart Shop Assistant](https://github.com/Ahmed-Abdrebbi/smart-shop-assistant) | Boutique mobile avec un assistant IA qui cherche des produits |
 | [✂️ Rock Paper Scissors](https://github.com/Ahmed-Abdrebbi/-Rock-Paper-Scissors-game) | The classic game in the browser |
-| [🪪 Profile Card](https://github.com/Ahmed-Abdrebbi/Profile-card) | A profile card built for the web |
+| [RestoHub](https://github.com/Ahmed-Abdrebbi/RestoHub) | Application de commande pour restaurant avec un serveur digital IA |
 
 ## 📊 Evidence
 
