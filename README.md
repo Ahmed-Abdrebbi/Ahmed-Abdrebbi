@@ -6,9 +6,9 @@
 
 <br/>
 
-[![LinkedIn](https://www.linkedin.com/in/ahmed-abdrebbi-227461403/)
-[![Instagram](https://www.instagram.com/a_7med84/)
-[![Reddit](https://www.reddit.com/user/HumanYesterday2713/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-abdrebbi-227461403/)
+[![Instagram](https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/a_7med84/)
+[![Reddit](https://img.shields.io/badge/Reddit-8B0000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/HumanYesterday2713/)
 
 </div>
 
