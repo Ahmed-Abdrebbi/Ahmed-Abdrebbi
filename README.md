@@ -21,10 +21,7 @@
 
 <img src="assets/t-report.svg" width="100%" alt="Forensic report"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Abdrebbi&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=c1121f&icon_color=c1121f&text_color=e8dcc0" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Abdrebbi&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=c1121f&icon_color=c1121f&text_color=e8dcc0" alt="Top languages"/>
-<br/>
-<img src="https://streak-stats.demolab.com?user=Ahmed-Abdrebbi&hide_border=true&background=0A0A0C&ring=C1121F&fire=C1121F&currStreakLabel=C1121F&sideNums=E8DCC0&currStreakNum=E8DCC0&sideLabels=E8DCC0&dates=8D8A85" alt="GitHub streak"/>
+<img src="assets/report.svg" width="100%" alt="JavaScript 97%, TypeScript 3%, CSS 0%"/>
 
 <img src="assets/t-trail.svg" width="100%" alt="Following the trail"/>
 
