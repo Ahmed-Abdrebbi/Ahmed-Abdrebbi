@@ -10,7 +10,7 @@
 
 <img src="assets/t-lab.svg" width="100%" alt="Lab equipment"/>
 
-<img src="assets/lab.svg" width="100%" alt="React Native, Expo, TypeScript, Node.js, Express, Prisma, PostgreSQL, Docker, Git"/>
+<img src="assets/lab.svg" width="100%" alt="React Native, Expo, TypeScript, Node.js, Express, Prisma, PostgreSQL, Prisma, Docker, Git, GitHub, VS Code, HTML, CSS, Figma, Photoshop, Illustrator, After Effects, Blender"/>
 
 <img src="assets/t-cases.svg" width="100%" alt="Open cases"/>
 
